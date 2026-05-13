@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+body{
+    
+    background-color: #67d6f8e8; /*color al fondo*/
+    color: rgb(58, 28, 0); /*color a letra q hereda*/
+    font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+header{
+    background-color: #d9f6ffe8;
+    position: sticky;
+    top: 0;
+}
+
+h1{
+    text-align: center;
+    margin: 40px;
+    padding: 40px 0px 40px 0px;
+}
+
+p{
+    font-size:24px;
+    font-weight:bold;
+    font-style:italic;
+}
+
+h2{
+    text-align:center;
+    font-weight:bolder;
+}
+
+span{
+    background-color:#f085a0
+}
+
+.resaltado{
+    background-color:#efffaa
+}
+
+.producto{
+    background-color: #f085a0;
+    width: 300px;
+    color: #79001e;
+    margin: 20px;
+    padding: 20px;
+    font-size: 15px;
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+
+    box-shadow: -2px 1px 35px -1px rgb(102, 0, 31);
+-webkit-box-shadow: -2px 1px 35px -1px  rgba(102, 0, 31);
+-moz-box-shadow: -2px 1px 35px -1px  rgba(102, 0, 31);
+}
+
+.indicaciones{
+    text-align: center;
+}
+.botonSeemore{
+    background-color:#efffaa;
+    width:150px;
+    height: 40px;
+    border-radius:20px;
+    border:#571900;
+}
+
+.contenedorProducto{
+    display: flex;
+    justify-content: center;
+}
+
+.ubicacionCafe{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.navegacion{
+    display: flex;
+    justify-content:space-evenly;
+}
+
+.link{
+    background-color:#f5829f;
+    color:#79001e;
+    padding:20px;
+    border-radius:20px;
+    text-decoration:none;
+}
+
+footer{
+    background-color:#f5829f;
+    color:#79001e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.redesSociales{
+    display: flex;
+    justify-content: space-evenly;
+    width: 300px;
+    padding-bottom: 20px;
+}
+
+@media(max-width: 768px){
+    .contenedorProducto{
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 567px){
+    .ubicacionCafe{
+        flex-wrap:wrap;
+    }
+}
